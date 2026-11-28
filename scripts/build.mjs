@@ -165,7 +165,6 @@ ${published ? `<meta property="article:published_time" content="${published}">\n
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/display.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/body-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="alternate" type="application/rss+xml" title="${esc(site.name)}" href="${c.P}/rss.xml">
 <link rel="stylesheet" href="/assets/style.css?v=${BUILD_ID}">
 <script type="application/ld+json">${JSON.stringify({ '@context': 'https://schema.org', '@graph': graph }).replace(/</g, '\\u003c')}</script>
 </head>
@@ -192,7 +191,7 @@ ${body.replace('<!--CRUMBS-->', crumbsNav(c, crumbs))}
   <div class="wrap foot__grid">
     <div><p class="logo logo--small"><span class="logo__a">GTA6</span><span class="logo__b">Touch</span></p><p class="foot__about">${esc(c.t('tagline'))}</p></div>
     <nav aria-label="${esc(c.t('footGuides'))}"><p class="foot__h">${esc(c.t('footGuides'))}</p>${secs.map(([k, s]) => `<a href="${c.P}/${k}/">${esc(s.name)}</a>`).join('')}</nav>
-    <nav aria-label="${esc(c.t('footSite'))}"><p class="foot__h">${esc(c.t('footSite'))}</p><a href="${c.P}/guides/">${esc(c.t('allGuides'))}</a><a href="${c.P}/wiki/">${esc(c.t('wikiNav'))}</a>${LEGAL.map((s) => `<a href="${pageUrl(c, s)}">${esc(c.t(`legal_${s}`))}</a>`).join('')}<a href="${c.P}/rss.xml">RSS</a></nav>
+    <nav aria-label="${esc(c.t('footSite'))}"><p class="foot__h">${esc(c.t('footSite'))}</p><a href="${c.P}/guides/">${esc(c.t('allGuides'))}</a><a href="${c.P}/wiki/">${esc(c.t('wikiNav'))}</a>${LEGAL.map((s) => `<a href="${pageUrl(c, s)}">${esc(c.t(`legal_${s}`))}</a>`).join('')}</nav>
   </div>
   <div class="wrap"><p class="foot__copy">© ${new Date().getFullYear()} ${esc(site.name)}. ${esc(c.t('copyright'))}</p></div>
 </footer>
@@ -530,7 +529,6 @@ write('404.html', layout(EN, { title: 'Page not found', description: 'This page 
 
 for (const c of CTX) {
   write(`${c.P}/search-index.json`.slice(1), JSON.stringify(c.guides.map((g) => ({ t: g.title, d: g.description, u: `${c.P}/${g.section}/${g.slug}/`, s: c.secName(g.section) }))));
-  write(`${c.P}/rss.xml`.slice(1), `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>${esc(site.name)}</title><link>${SITE_URL}${c.P}/</link><description>${esc(c.t('siteDescription'))}</description><language>${c.L}</language>\n${c.guides.slice(0, 40).map((g) => `<item><title>${esc(g.title)}</title><link>${SITE_URL}${c.P}/${g.section}/${g.slug}/</link><guid>${SITE_URL}${c.P}/${g.section}/${g.slug}/</guid><pubDate>${new Date(g.updated + 'T06:00:00Z').toUTCString()}</pubDate><description>${esc(g.description)}</description></item>`).join('\n')}\n</channel></rss>`);
 }
 
 // Sitemap: rebuilt on every build, one entry per page in every language, with hreflang alternates.
