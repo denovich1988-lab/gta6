@@ -102,19 +102,18 @@ const crumbsNav = (c, list) => list.length ? `<nav class="crumbs" aria-label="Br
 const faqHtml = (c, faq) => faq.length ? `<section class="faq" aria-labelledby="faq-h"><h2 id="faq-h">${esc(c.t('faq'))}</h2>${faq.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}</section>` : '';
 const faqSchema = (faq) => faq.length ? { '@type': 'FAQPage', mainEntity: faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) } : null;
 
-const googleTag = () => (site.gtmId ? `<script>
+const googleTag = () => (site.gtmId ? `<script async src="https://www.googletagmanager.com/gtm.js?id=${site.gtmId}"></script>
+<script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'granted'});
   gtag('consent', 'default', {ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied', analytics_storage: 'denied', region: ${JSON.stringify(EEA)}});
   try { var c = localStorage.getItem('consent'); if (c) gtag('consent', 'update', {analytics_storage: c === 'yes' ? 'granted' : 'denied'}); } catch (e) {}
-</script>
-<script>
+  gtag('js', new Date());
   // Standard GTM start event: the container's Page View / All Pages
   // triggers fire on 'gtm.js', which only this push provides.
   window.dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});
-</script>
-<script async src="https://www.googletagmanager.com/gtm.js?id=${site.gtmId}"></script>` : '');
+</script>` : '');
 
 const adsenseTag = () => (site.adsenseClient ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${site.adsenseClient}" crossorigin="anonymous"></script>` : '');
 
@@ -365,6 +364,14 @@ function home(c) {
   const mapGuide = bySlug.get('gta-6-map');
   const latest = c.guides.slice(0, 3);
   const newest = c.guides[0]?.updated || T0;
+  // Short intro text for search: what the site is and where to start. Links appear only for pages that exist.
+  const textLink = (slug, text) => { const g = bySlug.get(slug); return g ? `<a href="${href(g)}">${text}</a>` : text; };
+  const homeText = c.L !== 'en' ? '' : `<section class="wrap block hometext" aria-labelledby="about-h">
+  <h2 id="about-h">Your GTA 6 guide</h2>
+  <p>GTA6Touch is an independent GTA 6 guide for players who want a straight answer. Grand Theft Auto VI came out on November 19, 2026 on PS5 and Xbox Series X|S. It is set in the state of Leonida, home to Vice City, and you play as ${textLink('gta-6-jason-duval', 'Jason Duval')} and ${textLink('gta-6-lucia-caminos', 'Lucia Caminos')}.</p>
+  <p>Start with the ${textLink('gta-6-mission-list', 'GTA 6 mission list')} to see the story missions in order, then open a GTA 6 walkthrough when a mission stops you. The ${textLink('gta-6-map', 'GTA 6 map')} explains the six regions of Leonida, the ${textLink('gta-6-cheats', 'GTA 6 cheats')} page lists the codes confirmed for PS5 and Xbox, and the ${textLink('gta-6-cars', 'GTA 6 cars')} guide covers vehicles and how to keep one. For the long game there are the ${textLink('gta-6-100-completion', '100% completion checklist')}, ${textLink('gta-6-collectibles', 'collectibles')} and ${textLink('how-to-make-money-in-gta-6', 'how to make money in GTA 6')}.</p>
+  <p>Every fact is checked against Rockstar or two independent sources, and each page shows when it was last updated.</p>
+</section>`;
   const body = `
 <section class="mz" aria-label="Featured">
   <div class="mz__grid">
@@ -415,6 +422,7 @@ ${latest.length ? `<section class="wrap block" aria-labelledby="new-h">
   <div class="sec-head"><h2 id="new-h">Newswire</h2><a href="/guides/">${esc(c.t('allGuides'))}</a></div>
   <div class="wire">${latest.map((g, i) => `<a class="wire__c${i ? '' : ' wire__c--big'}" href="${href(g)}"><span class="wire__im"${bg(g.image)}></span><span class="wire__t"><b>${esc(g.title)}</b><span>${esc(g.description)}</span><small>${c.fmtDate(g.updated)} · ${g.minutes} min read</small></span></a>`).join('')}</div>
 </section>` : ''}
+${homeText}
 <div class="wrap">${faqHtml(c, faq)}</div>`;
   return layout(c, { title: '', description: c.t('siteDescription'), rel: '/', body, jsonLd: [itemList(c, c.t('latest'), c.guides.slice(0, 20)), faqSchema(faq)] });
 }

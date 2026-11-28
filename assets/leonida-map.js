@@ -1,4 +1,4 @@
-/* gta6box interactive Leonida map.
+/* GTA6Touch interactive Leonida map.
    Our own schematic drawing (not Rockstar artwork, not traced from fan maps).
    Region placement follows what Rockstar and several guides agree on;
    shapes and distances are illustrative, not to scale. */
@@ -105,7 +105,7 @@
     });
     var lk = el('text', { x: 410, y: 230, 'text-anchor': 'middle', style: 'font-size:10px' }, svg); lk.textContent = 'Lake Leonida';
     var comp = el('text', { x: 505, y: 625, 'text-anchor': 'middle', style: 'font-size:13px' }, svg); comp.textContent = 'N ↑';
-    var note = h('p', 'Schematic map drawn by gta6box, not to scale. Region positions follow Rockstar’s descriptions and agreeing guides; exact borders are approximate.');
+    var note = h('p', 'Schematic map drawn by GTA6Touch, not to scale. Region positions follow Rockstar’s descriptions and agreeing guides; exact borders are approximate.');
     note.className = 'note';
     left.appendChild(note);
 

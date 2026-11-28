@@ -648,3 +648,30 @@ input[data-done]:checked, .objs input:checked { background: var(--pink); border-
 .cform input:focus-visible, .cform select:focus-visible, .cform textarea:focus-visible { outline: 2px solid var(--pink); outline-offset: 2px; }
 .cform .btn { justify-self: start; }
 .cform__note { margin: 0; font-size: 14px; opacity: .75; }
+
+/* Mobile comfort pass (owner, 2026-11-29): bigger tap targets, readable small text, compact cookie bar, a "contents" button on long pages */
+.totop { position: fixed; right: 14px; bottom: calc(14px + env(safe-area-inset-bottom)); z-index: 30; display: none; align-items: center; gap: 6px; min-height: 46px; padding: 0 16px; border: 1px solid var(--line); border-radius: 999px; background: color-mix(in srgb, var(--dusk) 94%, transparent); color: var(--sand); font: 700 14px/1 inherit; font-family: inherit; cursor: pointer; box-shadow: 0 10px 30px -12px #000; }
+.totop[data-show] { display: inline-flex; }
+@media (max-width: 760px) {
+  .mz__search .btn { flex: 0 0 auto; padding: 0 16px; }
+  .mz__search input { padding: 12px; }
+  .sec-head a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 2px 0 12px; }
+  .leo-tabs button { min-height: 44px; }
+  .chips span { font-size: 13px; }
+  .chips time { font-size: inherit; }
+  .lmap__art small, .lmap__side li small, .note, small { font-size: 13px; }
+  .ghero { min-height: 300px; }
+  .prose { font-size: 17px; line-height: 1.65; }
+  .prose a, .toc a { text-underline-offset: 4px; }
+  .toc summary { min-height: 48px; }
+  .toc li a { display: block; padding: 9px 0; }
+  .foot a { display: inline-block; padding: 6px 0; }
+  .consent { gap: 8px 10px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); }
+  .consent p { font-size: 13px; line-height: 1.4; flex-basis: 100%; }
+  .consent .btn { min-height: 40px; font-size: 14px; }
+  .cform .btn { justify-self: stretch; justify-content: center; }
+}
+
+/* Home: short intro text */
+.hometext p { max-width: 72ch; color: var(--sand-2); font-size: 17px; line-height: 1.65; margin: 0 0 14px; }
+.hometext h2 { margin-bottom: 16px; }

@@ -179,3 +179,25 @@ document.querySelectorAll('[data-search-go]').forEach((b) => b.addEventListener(
     location.href = 'mailto:' + contactForm.dataset.contact + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
   });
 })();
+
+// Long pages on a phone: a floating button that jumps back to the page's contents list (or to the top).
+(function () {
+  const contents = document.querySelector('details.toc');
+  if (document.documentElement.scrollHeight < 3 * window.innerHeight) return;
+  const jumpButton = document.createElement('button');
+  jumpButton.type = 'button';
+  jumpButton.className = 'totop';
+  jumpButton.textContent = contents ? '↑ Contents' : '↑ Top';
+  jumpButton.addEventListener('click', () => {
+    if (contents) { contents.open = true; contents.scrollIntoView({ block: 'start' }); window.scrollBy(0, -80); }
+    else window.scrollTo({ top: 0 });
+  });
+  document.body.appendChild(jumpButton);
+  const consentBar = document.querySelector('[data-consent]');
+  const update = () => {
+    const consentOpen = consentBar && !consentBar.hidden;
+    if (window.scrollY > 1.5 * window.innerHeight && !consentOpen) jumpButton.setAttribute('data-show', ''); else jumpButton.removeAttribute('data-show');
+  };
+  window.addEventListener('scroll', update, { passive: true });
+  update();
+})();
