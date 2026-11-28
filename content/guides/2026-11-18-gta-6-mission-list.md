@@ -255,4 +255,4 @@ Optional missions from characters around the map are listed in [GTA 6 Strangers 
 
 ## More help
 
-New to the game? Start with [how to play GTA 6](/missions/gta-6-beginners-guide/). For the long game, see the [100% completion checklist](/missions/gta-6-100-completion/), the [trophy guide](/missions/gta-6-trophies/) and [GTA 6 challenges](/missions/gta-6-challenges/). Bookmark this page or follow our [RSS feed](/rss.xml).
+New to the game? Start with [how to play GTA 6](/missions/gta-6-beginners-guide/). For the long game, see the [100% completion checklist](/missions/gta-6-100-completion/), the [trophy guide](/missions/gta-6-trophies/) and [GTA 6 challenges](/missions/gta-6-challenges/). Bookmark this page to come back to it.
