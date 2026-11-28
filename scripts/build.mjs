@@ -282,7 +282,7 @@ ${related.length ? `<section class="wrap more"><h2>${esc(c.t(g.isBlog ? 'readNex
   return layout(c, {
     title: g.seoTitle || g.title, description: g.description, rel, ogType: 'article', published: g.date, modified: g.updated,
     crumbs: [[c.secName(g.section), `${c.P}/${g.section}/`], [g.title, c.P + rel]], body,
-    jsonLd: [{ '@type': g.isBlog ? 'BlogPosting' : 'Article', '@id': `${url}#article`, headline: g.title, description: g.description, abstract: g.summary.join(' '), datePublished: g.date, dateModified: g.updated, url, mainEntityOfPage: url, image: hasImg(g.image) ? `${SITE_URL}/assets/img/${g.image}.webp` : OG, author: { '@type': 'Organization', '@id': ORG_ID, name: site.name, url: `${SITE_URL}/about/` }, publisher: { '@id': ORG_ID }, about: GAME, articleSection: c.secName(g.section), wordCount: g.words, inLanguage: c.L, isAccessibleForFree: true, citation: g.sources.map((s) => s.url) }, faqSchema(g.faq), videoSchema(g, url)].filter(Boolean),
+    jsonLd: [{ '@type': g.isBlog ? 'BlogPosting' : 'Article', '@id': `${url}#article`, headline: g.title, description: g.description, abstract: g.summary.join(' '), datePublished: g.date, dateModified: g.updated, url, mainEntityOfPage: url, image: hasImg(g.image) ? `${SITE_URL}/assets/img/${g.image}.webp` : OG, author: { '@type': 'Organization', '@id': ORG_ID, name: site.name, url: `${SITE_URL}/about/` }, publisher: { '@id': ORG_ID }, about: GAME, articleSection: c.secName(g.section), wordCount: g.words, inLanguage: c.L, isAccessibleForFree: true, citation: g.sources.map((s) => s.name) }, faqSchema(g.faq), videoSchema(g, url)].filter(Boolean),
   });
 }
 

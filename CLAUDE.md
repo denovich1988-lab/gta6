@@ -9,6 +9,8 @@ This branch (`gta6touch`) is the new site. `main` still builds the old gta6box.c
 - **Rework rules:** write in our own words for players; no retelling of other guides and no "X says / X reports / X lists" in the text (sources go only into `sources`). Start with the answer, keep only steps two sources agree on, add a "Where players get stuck" section on walkthroughs. Cut padding; shorter and correct beats long.
 - A reworked page moves from `archive/` to `content/` with today's date in the file name and `date`. Links to pages still in the archive render as plain text automatically.
 - New illustrations for every published page (different scenes from gta6box); until then the page uses the old picture.
+- **Other sites' links (owner, 2026-11-29): every link to another website is `rel="nofollow noopener"`, so nothing of ours passes weight to other sites.** The build adds it to every external link in page text and to the video link. Sources stay out of the page: `sources` is our verification record, and the structured data lists source names only, never their URLs. Never add a followed external link in templates.
+- **Daily task (owner, 2026-11-29): 5 pages every morning, English only.** It replaces the old "10 guides and 2 blog posts" task described further down.
 - Old gta6box.com: when gta6touch goes live, set it to noindex (no 301 redirect to the new domain).
 
 ---
