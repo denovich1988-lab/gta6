@@ -2,7 +2,7 @@
 
 - **Blog publishing PAUSED (owner, 2026-11-27): do not write or publish blog posts until the owner says so.**
 
-This branch (`gta6touch`) is the new site. `main` still builds the old gta6box.com; do not publish there.
+This branch (`gta6touch`) is the site. `main` holds the old gta6box.com code, which is no longer online; do not publish there.
 - Brand GTA6Touch, English only (no translations until the owner asks), no ads or GTM until the owner gives new IDs.
 - Dark game design (approved mockup v2): full-image heroes, Anton + Manrope, sunset gradient, mission tracker saved in the browser.
 - **Pace: at most 5 pages a day.** Each day: rework pages from `archive/` (old gta6box texts) or write new ones from `keywords.md`, top to bottom. Never publish more than 5 in a day, never bulk-publish.
@@ -11,7 +11,7 @@ This branch (`gta6touch`) is the new site. `main` still builds the old gta6box.c
 - New illustrations for every published page (different scenes from gta6box); until then the page uses the old picture.
 - **Other sites' links (owner, 2026-11-29): every link to another website is `rel="nofollow noopener"`, so nothing of ours passes weight to other sites.** The build adds it to every external link in page text and to the video link. Sources stay out of the page: `sources` is our verification record, and the structured data lists source names only, never their URLs. Never add a followed external link in templates.
 - **Daily task (owner, 2026-11-29): 5 pages every morning, English only.** It replaces the old "10 guides and 2 blog posts" task described further down.
-- Old gta6box.com: when gta6touch goes live, set it to noindex (no 301 redirect to the new domain).
+- Old gta6box.com was removed from the server on 2026-11-29 (owner): the domain answers 410 Gone, no redirect to the new domain. Do not publish to `main` and do not bring gta6box back. No RSS feed on gta6touch (owner, 2026-11-29).
 
 ---
 
