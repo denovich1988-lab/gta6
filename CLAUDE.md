@@ -11,6 +11,7 @@ This branch (`gta6touch`) is the site. `main` holds the old gta6box.com code, wh
 - New illustrations for every published page (different scenes from gta6box); until then the page uses the old picture.
 - **Other sites' links (owner, 2026-11-29): every link to another website is `rel="nofollow noopener"`, so nothing of ours passes weight to other sites.** The build adds it to every external link in page text and to the video link. Sources stay out of the page: `sources` is our verification record, and the structured data lists source names only, never their URLs. Never add a followed external link in templates.
 - **Daily task (owner, 2026-11-29): 5 pages every morning, English only.** It replaces the old "10 guides and 2 blog posts" task described further down.
+- **Content plan (owner, 2026-11-29): `keywords-kd30.md`** — 332 keywords with KD 0–30, lowest KD first. The daily 5 pages come from it, top to bottom, following the "How to use it" notes in that file (one page per search intent, variants go into headings and FAQ). Every page is a guide in a normal section (`news`, `buying`, `pc`, `online`, `characters`, `map`…): the blog stays paused, so explainer topics such as budget or sales are published as `news` guides. `keywords.md` is the older plan and is used only for volumes of keywords that are not in the new file.
 - Old gta6box.com was removed from the server on 2026-11-29 (owner): the domain answers 410 Gone, no redirect to the new domain. Do not publish to `main` and do not bring gta6box back. No RSS feed on gta6touch (owner, 2026-11-29).
 
 ---
