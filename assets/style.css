@@ -639,3 +639,12 @@ input[data-done]:checked, .objs input:checked { background: var(--pink); border-
   .job__list { border-right: 0; }
   .wire { grid-template-columns: 1fr; }
 }
+
+/* Contact form */
+.cform { display: grid; gap: 16px; max-width: 640px; margin: 24px 0 8px; }
+.cform label { display: grid; gap: 6px; font-weight: 700; font-size: 15px; }
+.cform input, .cform select, .cform textarea { width: 100%; min-height: 48px; padding: 10px 14px; border-radius: 10px; border: 1.5px solid var(--line); background: var(--panel); color: inherit; font: inherit; font-weight: 400; }
+.cform textarea { min-height: 150px; resize: vertical; }
+.cform input:focus-visible, .cform select:focus-visible, .cform textarea:focus-visible { outline: 2px solid var(--pink); outline-offset: 2px; }
+.cform .btn { justify-self: start; }
+.cform__note { margin: 0; font-size: 14px; opacity: .75; }

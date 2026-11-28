@@ -164,3 +164,18 @@ document.querySelectorAll('[data-search-go]').forEach((b) => b.addEventListener(
   const a = b.parentElement.querySelector('[data-results] a');
   if (a) location.href = a.href; else b.parentElement.querySelector('input').focus();
 }));
+
+// Contact form: the site has no server, so the form hands the message to the visitor's own email app.
+(function () {
+  const contactForm = document.querySelector('form[data-contact]');
+  if (!contactForm) return;
+  contactForm.addEventListener('submit', (event) => {
+    event.preventDefault();
+    const fieldValue = (name) => (contactForm.elements[name].value || '').trim();
+    const lines = [fieldValue('message')];
+    if (fieldValue('page')) lines.push('', 'Page: ' + fieldValue('page'));
+    if (fieldValue('name')) lines.push('', fieldValue('name'));
+    const subject = 'GTA6Touch: ' + fieldValue('topic');
+    location.href = 'mailto:' + contactForm.dataset.contact + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\n'));
+  });
+})();

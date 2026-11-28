@@ -494,6 +494,7 @@ function wikiPage(c) {
 }
 
 function staticPage(c, pg) {
+  pg = { ...pg, title: fill(pg.title), description: fill(pg.description) };
   const rel = `/${pg.slug}/`;
   const body = `<article class="wrap page"><!--CRUMBS--><h1>${esc(pg.title)}</h1><p class="muted">${esc(c.t('updated'))}: <time datetime="${pg.updated}">${c.fmtDate(pg.updated)}</time></p><div class="prose">${localize(c, pg.html)}</div></article>`;
   return layout(c, { title: pg.title, description: pg.description, rel, crumbs: [[pg.title, c.P + rel]], body, jsonLd: [{ '@type': pg.schemaType || 'WebPage', '@id': `${SITE_URL}${c.P}${rel}#page`, name: pg.title, url: SITE_URL + c.P + rel, inLanguage: c.L, isPartOf: { '@id': WEB_ID }, dateModified: pg.updated }] });
