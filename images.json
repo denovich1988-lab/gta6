@@ -777,6 +777,26 @@
     "g-dlc": {
       "id": "c16755cb-41be-48b3-a782-259eff3d1b50",
       "alt": "Illustration of an unfinished causeway bridge with cranes reaching toward a small island at dusk"
+    },
+    "g-gameplay-drive": {
+      "id": "222852a4-f8ae-4774-91f5-769caf555ac0",
+      "alt": "Illustration of a teal convertible drifting around a corner of a palm-lined beachfront avenue in late afternoon sun"
+    },
+    "g-pc-shop-window": {
+      "id": "286208d1-49c1-4cef-9505-c5e65f44ff31",
+      "alt": "Illustration of an electronics store window with a keyboard, mouse and blank monitor reflecting a tropical sunset street"
+    },
+    "g-budget-guide": {
+      "id": "73fc9b3f-1ab3-4013-b49e-9c9aebe45862",
+      "alt": "Illustration of a waterfront construction site with tower cranes around an unfinished glass skyscraper at dusk"
+    },
+    "g-online-skydivers": {
+      "id": "0208c426-a789-4efd-9b30-703e64d21144",
+      "alt": "Illustration of four tiny skydivers with coloured smoke trails falling in formation above a tropical coastline"
+    },
+    "g-crossplay-towers": {
+      "id": "d3e2a1fb-50db-4c87-baa1-08d055ca9855",
+      "alt": "Illustration of a pink and a teal lifeguard tower joined by a string of lights on an empty beach at dusk"
     }
   },
   "sections": {
