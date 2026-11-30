@@ -797,6 +797,26 @@
     "g-crossplay-towers": {
       "id": "d3e2a1fb-50db-4c87-baa1-08d055ca9855",
       "alt": "Illustration of a pink and a teal lifeguard tower joined by a string of lights on an empty beach at dusk"
+    },
+    "g-graphics-wet-street": {
+      "id": "54081b2f-fe7f-402d-b5da-f0798d20904f",
+      "alt": "Illustration of a convertible on a rain-soaked city side street at dusk with neon reflections in the puddles"
+    },
+    "g-development-mocap": {
+      "id": "0d0c69f2-a3b5-4e52-ba68-a145b52a2493",
+      "alt": "Illustration of an empty motion-capture stage in a warehouse with tripods and marker suits, open to palm trees at dusk"
+    },
+    "g-file-size-containers": {
+      "id": "6408c911-2261-47a0-9068-a09b99089d23",
+      "alt": "Illustration of a port crane lowering an oversized shipping container onto a full stack at dusk"
+    },
+    "g-physical-copy-shop": {
+      "id": "0a75e015-48ba-41c3-84e9-a45b71852999",
+      "alt": "Illustration of an open empty game case and a folded poster on a game shop counter in sunset light"
+    },
+    "g-news-van": {
+      "id": "ecf3aec3-634c-4fbb-8b34-286e8b6bab8b",
+      "alt": "Illustration of a news broadcast van with a satellite mast and a camera tripod on a beachfront promenade at dusk"
     }
   },
   "sections": {
