@@ -817,6 +817,26 @@
     "g-news-van": {
       "id": "ecf3aec3-634c-4fbb-8b34-286e8b6bab8b",
       "alt": "Illustration of a news broadcast van with a satellite mast and a camera tripod on a beachfront promenade at dusk"
+    },
+    "g-platforms-consoles": {
+      "id": "727fce84-5371-4e4d-ab78-0afd693723ae",
+      "alt": "Illustration of three generic game consoles on a TV stand in an apartment with a balcony open to a sunset bay"
+    },
+    "g-sales-queue": {
+      "id": "2e93dd9a-14cb-4277-b229-6560ba1cdc65",
+      "alt": "Illustration of a long queue of small silhouettes outside a game shop in a strip mall at dusk"
+    },
+    "g-radio-dashboard": {
+      "id": "c914df41-3de6-4e5d-992c-78cce7c0d5e7",
+      "alt": "Illustration of a glowing retro car radio in a convertible dashboard facing an ocean sunset and a radio tower"
+    },
+    "g-collectors-box": {
+      "id": "6c1f03b0-6148-4b94-986b-89719244ee0f",
+      "alt": "Illustration of an open pink gift box on a shelf beside an alligator figurine, sunglasses, a straw hat and a rolled map"
+    },
+    "g-ps5-bundle-porch": {
+      "id": "70dfa30e-dae5-4dea-bc19-8596d73c93c4",
+      "alt": "Illustration of an open shipping box with a white game console and two gamepads on a beach house porch at dusk"
     }
   },
   "sections": {
