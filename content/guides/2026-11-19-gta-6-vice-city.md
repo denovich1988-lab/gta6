@@ -69,7 +69,7 @@ Leonida has five counties, and Vice City fills most of Vice-Dale County in the s
 - **Vice Beach**, a long barrier island across the bay to the east, joined to the mainland by bridges.
 - **The bay islands** between the two, including Starfish Island and the Rialto Islands.
 
-Vice City International Airport is on the west side. The road south passes the town of Hamlet and carries on to the Leonida Keys, where the game begins. Interstate 404 leads north-west across the state to [Port Gellhorn](/map/port-gellhorn/). The other regions are in our [GTA 6 map guide](/map/gta-6-map/).
+Vice City International Airport is on the west side. The road south passes the town of Hamlet and carries on to the Leonida Keys, where the game begins. Interstate 404 leads north-west across the state to [Port Gellhorn](/map/port-gellhorn-gta-6/). The other regions are in our [GTA 6 map guide](/map/gta-6-map/).
 
 ## What city is GTA 6 based on?
 

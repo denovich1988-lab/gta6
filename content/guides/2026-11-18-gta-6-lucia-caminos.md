@@ -5,7 +5,7 @@ description: "GTA 6 Lucia guide: who Lucia Caminos is, her backstory, her bond w
 image: g-lucia-caminos
 section: characters
 date: 2026-11-18
-updated: 2026-11-29
+updated: 2026-12-02
 status: confirmed
 summary:
   - "Lucia Caminos is one of the two playable leads of GTA 6 and the character you control in the first mission, the Prologue."
@@ -130,6 +130,7 @@ The accurate claim is that Lucia is the first female lead in a 3D-era mainline G
 - **'You can switch to her whenever you like.'** Not until Chapter 2, after Coffee Break.
 - **'The prison has two names.'** Rockstar's character description calls it Leonida Penitentiary, while launch guides name the Prologue's location as Hamlet Correctional. Both refer to where she is held at the start.
 - **'Her actress was never confirmed.'** That was true for years, but the credits settled it at launch.
+- **'She is the GTA 6 cover girl.'** Not quite. Lucia is the girl most people mean when they search for the GTA 6 girl, and she stands beside Jason on the box. The woman fans call the cover girl is a separate, unnamed figure in a side panel; both are described in our [GTA 6 poster and cover art guide](/news/gta-6-cover/).
 
 ## What is not known yet
 

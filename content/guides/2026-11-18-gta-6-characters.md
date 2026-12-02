@@ -108,7 +108,7 @@ The supporting cast is tied to where you live at that point in the story, so it 
 - **Moses:** the mechanic who buys stolen cars and registers the ones you keep.
 - **Billy:** leader of the bikers at the Thrillbilly Mud Club; his races and jobs are optional.
 
-More on these contacts is in the [Port Gellhorn](/map/port-gellhorn/) guide.
+More on these contacts is in the [Port Gellhorn](/map/port-gellhorn-gta-6/) guide.
 
 ### Vice City (Chapters 3 and 4)
 
