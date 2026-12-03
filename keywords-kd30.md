@@ -72,35 +72,35 @@ Rows: 332.
 - [x] is gta 6 gonna be cross platform | 800 | 0 | Онлайн и кроссплей → online/gta-6-crossplay
 - [x] will gta 6 be cross platform xbox and ps5 | 800 | 0 | Онлайн и кроссплей → online/gta-6-crossplay
 - [x] will gta6 be crossplay | 800 | 0 | Онлайн и кроссплей → online/gta-6-crossplay
-- [ ] gta 5 vs gta 6 map | 800 | 0 | Карта и места
+- [x] gta 5 vs gta 6 map | 800 | 0 | Карта и места → map/gta-6-map-size
 - [x] gta 6 sales so far | 700 | 0 | Продажи → news/gta-6-sales
 - [x] how much has rockstar made from gta 6 | 700 | 0 | Продажи → news/gta-6-sales
 - [x] who plays jason in gta 6 | 700 | 0 | Персонажи и актёры → characters/gta-6-jason-duval
 - [x] how much storage will gta 6 take | 600 | 0 | Размер игры → buying/gta-6-file-size
 - [x] gta 6 cross platform | 600 | 0 | Онлайн и кроссплей → online/gta-6-crossplay
-- [ ] gta 6 new features | 600 | 0 | Игра: миссии, машины, оружие
+- [x] gta 6 new features | 600 | 0 | Игра: миссии, машины, оружие → news/gta-6-new-features
 - [x] is gta 6 only on ps5 | 600 | 0 | Платформы и контроллер → buying/gta-6-platforms
 - [x] what console will gta 6 be on | 600 | 0 | Платформы и контроллер → buying/gta-6-platforms
 - [x] gta 6 id verification | 600 | 0 | Возрастной рейтинг → buying/gta-6-age-rating
 - [x] gta 6 vice city | 600 | 0 | Карта и места → map/gta-6-vice-city
 - [x] how much does gta 6 cost to make | 600 | 0 | Бюджет и разработка → news/gta-6-budget
-- [ ] gta 6 requirements | 600 | 0 | PC и системные требования
+- [x] gta 6 requirements | 600 | 0 | PC и системные требования → pc/gta-6-pc-requirements
 - [x] jason gta 6 voice actor | 600 | 0 | Персонажи и актёры → characters/gta-6-jason-duval
-- [ ] gta 6 pride parade | 600 | 0 | Игра: миссии, машины, оружие
+- [x] gta 6 pride parade | 600 | 0 | Игра: миссии, машины, оружие → news/gta-6-new-features
 - [x] gta 6 60fps | 600 | 0 | PC и системные требования → news/gta-6-graphics
 - [x] is gta 6 going to be on ps4 | 500 | 0 | Платформы и контроллер → buying/gta-6-platforms
 - [x] will gta 6 release on pc | 500 | 0 | PC и системные требования → pc/gta-6-pc-release-date
-- [ ] gta 6 missions | 500 | 0 | Игра: миссии, машины, оружие
+- [x] gta 6 missions | 500 | 0 | Игра: миссии, машины, оружие → missions/gta-6-mission-list
 - [x] how long did gta 6 take to make | 500 | 0 | Бюджет и разработка → news/gta-6-development
 - [x] will gta 6 have online at launch | 500 | 0 | Онлайн и кроссплей → online/gta-6-online
-- [ ] will gta 6 have cheat codes | 500 | 0 | Игра: миссии, машины, оружие
-- [ ] gta 6 photos | 500 | 0 | Картинки, обложка, мемы
+- [x] will gta 6 have cheat codes | 500 | 0 | Игра: миссии, машины, оружие → cheats/gta-6-cheats
+- [x] gta 6 photos | 500 | 0 | Картинки, обложка, мемы → news/gta-6-screenshots
 - [x] is gta 6 coming to switch 2 | 500 | 0 | Платформы и контроллер → buying/gta-6-platforms
 - [x] can you play gta 6 on pc | 500 | 0 | PC и системные требования → pc/gta-6-pc-release-date
 - [x] how many gb is gta 6 | 500 | 0 | Размер игры → buying/gta-6-file-size
 - [x] gta6 pc release | 500 | 0 | PC и системные требования → pc/gta-6-pc-release-date
 - [x] xbox gta 6 | 450 | 0 | Цена и издания → buying/gta-6-platforms
-- [ ] how big is the gta 6 map | 450 | 0 | Карта и места
+- [x] how big is the gta 6 map | 450 | 0 | Карта и места → map/gta-6-map-size
 - [x] will gta6 have online | 450 | 0 | Онлайн и кроссплей → online/gta-6-online
 - [x] will gta 6 have crossplay | 450 | 0 | Онлайн и кроссплей → online/gta-6-crossplay
 - [x] gta 6 radio stations | 450 | 0 | Радио и музыка → news/gta-6-radio-stations
@@ -109,13 +109,13 @@ Rows: 332.
 - [x] is gta 6 gonna have online | 400 | 0 | Онлайн и кроссплей → online/gta-6-online
 - [x] will gta 6 be on steam | 400 | 0 | PC и системные требования → pc/gta-6-pc-release-date
 - [x] how much money did it take to make gta 6 | 400 | 0 | Бюджет и разработка → news/gta-6-budget
-- [ ] gta 6 background | 400 | 0 | Картинки, обложка, мемы
+- [x] gta 6 background | 400 | 0 | Картинки, обложка, мемы → news/gta-6-screenshots
 - [x] how much space is gta 6 | 400 | 0 | Размер игры → buying/gta-6-file-size
-- [ ] gta 6 map comparison | 400 | 0 | Карта и места
+- [x] gta 6 map comparison | 400 | 0 | Карта и места → map/gta-6-map-size
 - [x] will gta 6 be on xbox series x | 400 | 0 | Цена и издания → buying/gta-6-platforms
-- [ ] gta 6 club | 350 | 0 | Игра: миссии, машины, оружие
+- [x] gta 6 club | 350 | 0 | Игра: миссии, машины, оружие → map/gta-6-nightclubs
 - [x] what can you play gta 6 on | 350 | 0 | Платформы и контроллер → buying/gta-6-platforms
-- [ ] gta 6 recommended specs | 350 | 0 | PC и системные требования
+- [x] gta 6 recommended specs | 350 | 0 | PC и системные требования → pc/gta-6-pc-requirements
 - [x] how much gigabytes is gta 6 | 350 | 0 | Размер игры → buying/gta-6-file-size
 - [x] ps5 pro gta 6 bundle | 350 | 0 | Цена и издания → buying/gta-6-ps5-bundle
 - [x] is gta 6 gonna be crossplay | 350 | 0 | Онлайн и кроссплей → online/gta-6-crossplay
@@ -157,27 +157,27 @@ Rows: 332.
 - [x] will gta 6 be multiplayer | 250 | 0 | Онлайн и кроссплей → online/gta-6-online
 - [ ] gta 6 price confirmed | 13000 | 1 | Цена и издания
 - [x] gta 6 cover girl | 6600 | 1 | Персонажи и актёры → news/gta-6-cover
-- [ ] gta 6 map vs gta 5 | 2700 | 1 | Карта и места
+- [x] gta 6 map vs gta 5 | 2700 | 1 | Карта и места → map/gta-6-map-size
 - [ ] gta 6 rival game samson | 2100 | 1 | Новости и общее
 - [ ] how long is gta 6 story mode | 1500 | 1 | Игра: миссии, машины, оружие
 - [x] how much storage is gta 6 | 1300 | 1 | Размер игры → buying/gta-6-file-size
-- [ ] how big is gta 6 | 1300 | 1 | Размер игры
+- [x] how big is gta 6 | 1300 | 1 | Размер игры → map/gta-6-map-size
 - [ ] gta 6 story mode length | 1200 | 1 | Игра: миссии, машины, оружие
 - [x] gta6 lucia | 1200 | 1 | Персонажи и актёры → characters/gta-6-lucia-caminos
 - [x] gta vi gameplay | 1200 | 1 | Игра: миссии, машины, оружие → news/gta-6-gameplay
 - [x] gta 6 gb size | 1100 | 1 | Размер игры → buying/gta-6-file-size
-- [ ] how big is gta 6 gonna be | 1100 | 1 | Размер игры
+- [x] how big is gta 6 gonna be | 1100 | 1 | Размер игры → map/gta-6-map-size
 - [ ] how long will gta 6 story be | 900 | 1 | Игра: миссии, машины, оружие
 - [x] gta vi collector's edition | 800 | 1 | Цена и издания → buying/gta-6-collectors-edition
 - [ ] gta 6 story length | 600 | 1 | Игра: миссии, машины, оружие
-- [ ] gta 6 pc specs | 500 | 1 | PC и системные требования
+- [x] gta 6 pc specs | 500 | 1 | PC и системные требования → pc/gta-6-pc-requirements
 - [x] who is lucia in gta 6 | 450 | 1 | Персонажи и актёры → characters/gta-6-lucia-caminos
 - [x] gta 6 budget cost | 450 | 1 | Бюджет и разработка → news/gta-6-budget
-- [ ] gta 6 map compared to gta 5 | 400 | 1 | Карта и места
+- [x] gta 6 map compared to gta 5 | 400 | 1 | Карта и места → map/gta-6-map-size
 - [x] how much has rockstar spent on gta 6 | 400 | 1 | Бюджет и разработка → news/gta-6-budget
 - [x] gta 6 memory size | 400 | 1 | Размер игры → buying/gta-6-file-size
 - [ ] gta6 logo | 400 | 1 | Картинки, обложка, мемы
-- [ ] how big is gta 6 map | 350 | 1 | Размер игры
+- [x] how big is gta 6 map | 350 | 1 | Размер игры → map/gta-6-map-size
 - [x] gta vi xbox | 300 | 1 | Цена и издания → buying/gta-6-platforms
 - [x] gta 6 playlist | 300 | 1 | Радио и музыка → news/gta-6-radio-stations
 - [x] lucia gta vi | 300 | 1 | Персонажи и актёры → characters/gta-6-lucia-caminos
@@ -186,13 +186,13 @@ Rows: 332.
 - [x] will gta 6 come out on pc | 250 | 1 | PC и системные требования → pc/gta-6-pc-release-date
 - [ ] how much will gta 6 cost | 15000 | 2 | Цена и издания
 - [x] how much did it cost to make gta 6 | 3000 | 2 | Бюджет и разработка → news/gta-6-budget
-- [ ] gta 6 pc requirements | 2800 | 2 | PC и системные требования
+- [x] gta 6 pc requirements | 2800 | 2 | PC и системные требования → pc/gta-6-pc-requirements
 - [x] gta 6 location | 2400 | 2 | Карта и места → map/gta-6-map
 - [x] gta 6 cost to make | 2400 | 2 | Бюджет и разработка → news/gta-6-budget
-- [ ] gta 6 system requirements pc | 2000 | 2 | PC и системные требования
-- [ ] gta 6 system requirements | 1900 | 2 | PC и системные требования
+- [x] gta 6 system requirements pc | 2000 | 2 | PC и системные требования → pc/gta-6-pc-requirements
+- [x] gta 6 system requirements | 1900 | 2 | PC и системные требования → pc/gta-6-pc-requirements
 - [x] gta 6 development cost | 1800 | 2 | Бюджет и разработка → news/gta-6-budget
-- [ ] how many gigs will gta 6 be | 1100 | 2 | Размер игры
+- [x] how many gigs will gta 6 be | 1100 | 2 | Размер игры → buying/gta-6-file-size
 - [x] gta 6 production cost | 1100 | 2 | Бюджет и разработка → news/gta-6-budget
 - [x] gta vi lucia | 900 | 2 | Персонажи и актёры → characters/gta-6-lucia-caminos
 - [x] gta 6 latest news | 800 | 2 | Новости и общее → news/gta-6-news
@@ -202,14 +202,14 @@ Rows: 332.
 - [x] cost to make gta 6 | 450 | 2 | Бюджет и разработка → news/gta-6-budget
 - [x] how much did rockstar spend on gta 6 | 350 | 2 | Бюджет и разработка → news/gta-6-budget
 - [x] who voices lucia in gta 6 | 300 | 2 | Персонажи и актёры → characters/gta-6-lucia-caminos
-- [ ] gta6 map size | 300 | 2 | Размер игры
+- [x] gta6 map size | 300 | 2 | Размер игры → map/gta-6-map-size
 - [x] girl gta 6 | 250 | 2 | Персонажи и актёры → characters/gta-6-lucia-caminos
 - [x] gta 6 collector's edition | 17000 | 3 | Цена и издания → buying/gta-6-collectors-edition
 - [ ] gta vi dualsense controller | 4600 | 3 | Платформы и контроллер
 - [x] gta 6 no disc | 3600 | 3 | Цена и издания → buying/gta-6-physical-copy
 - [x] when will gta 6 online come out | 2100 | 3 | Онлайн и кроссплей → online/gta-6-online
 - [x] lucia gta6 | 2000 | 3 | Персонажи и актёры → characters/gta-6-lucia-caminos
-- [ ] how big will gta 6 be | 1500 | 3 | Размер игры
+- [x] how big will gta 6 be | 1500 | 3 | Размер игры → map/gta-6-map-size
 - [x] gta 6 nintendo switch 2 | 1200 | 3 | Платформы и контроллер → buying/gta-6-platforms
 - [x] gta 6 songs | 500 | 3 | Радио и музыка → news/gta-6-radio-stations
 - [x] gta vi budget | 450 | 3 | Бюджет и разработка → news/gta-6-budget
@@ -218,14 +218,14 @@ Rows: 332.
 - [x] gta 6 song list | 300 | 3 | Радио и музыка → news/gta-6-radio-stations
 - [x] is gta 6 on xbox series s | 250 | 3 | Цена и издания → buying/gta-6-platforms
 - [ ] gta 6 controller | 9100 | 4 | Платформы и контроллер
-- [ ] gta 6 screenshots | 6500 | 4 | Картинки, обложка, мемы
+- [x] gta 6 screenshots | 6500 | 4 | Картинки, обложка, мемы → news/gta-6-screenshots
 - [ ] how much is gta 6 going to cost | 3900 | 4 | Цена и издания
 - [x] jason gta 6 | 2700 | 4 | Персонажи и актёры → characters/gta-6-jason-duval
 - [x] how many gb will gta 6 be | 1500 | 4 | Размер игры → buying/gta-6-file-size
 - [ ] gta 6 cars | 1500 | 4 | Игра: миссии, машины, оружие
 - [x] lucia gta 6 actress | 600 | 4 | Персонажи и актёры → characters/gta-6-lucia-caminos
 - [x] gta 6 music | 600 | 4 | Радио и музыка → news/gta-6-radio-stations
-- [ ] gta 6 map size compared to gta 5 | 600 | 4 | Размер игры
+- [x] gta 6 map size compared to gta 5 | 600 | 4 | Размер игры → map/gta-6-map-size
 - [x] gta 6 storage | 500 | 4 | Размер игры → buying/gta-6-file-size
 - [x] is gta 6 on xbox | 500 | 4 | Цена и издания → buying/gta-6-platforms
 - [ ] gta vi mapping project | 500 | 4 | Карта и места
@@ -248,7 +248,7 @@ Rows: 332.
 - [x] gta 6 release date pc | 6300 | 6 | PC и системные требования → pc/gta-6-pc-release-date
 - [ ] gta 6 mapping project | 4600 | 6 | Карта и места
 - [ ] gta vi price | 2700 | 6 | Цена и издания
-- [ ] how many gigs is gta 6 | 1600 | 6 | Размер игры
+- [x] how many gigs is gta 6 | 1600 | 6 | Размер игры → buying/gta-6-file-size
 - [x] gta6 girl | 700 | 6 | Персонажи и актёры → characters/gta-6-lucia-caminos
 - [x] what is the budget for gta 6 | 450 | 6 | Бюджет и разработка → news/gta-6-budget
 - [x] gta 6 nintendo switch | 450 | 6 | Платформы и контроллер → buying/gta-6-platforms

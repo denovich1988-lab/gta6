@@ -5,7 +5,7 @@ description: "GTA 6 storage size is up to 212 GB on PS5 and Xbox Series X|S. See
 image: g-file-size-containers
 section: buying
 date: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-03
 status: confirmed
 summary:
   - "Rockstar says GTA 6 needs up to 212 GB of free space, depending on the console; the download itself is about 210 GB."
@@ -67,7 +67,7 @@ Rockstar's wording is "up to 212 GB depending on your device". It has not publis
 
 ## How many GB is GTA 6 after the latest update?
 
-Three updates have been released so far, two before launch and one after. None of them changes the picture: each download was between about 0.6 GB and a couple of gigabytes.
+If you are asking how many gigs GTA 6 is today, the answer is still about 210. Three updates have been released so far, two before launch and one after. None of them changes the picture: each download was between about 0.6 GB and a couple of gigabytes.
 
 | Update | Date | PS5 | Xbox Series X\|S | Patch notes |
 |---|---|---|---|---|
