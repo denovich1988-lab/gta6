@@ -5,7 +5,7 @@ description: "The GTA 6 mission list in story order: the Prologue and Chapter 1 
 image: g-mission-list
 section: missions
 date: 2026-11-18
-updated: 2026-11-26
+updated: 2026-12-04
 status: live
 hub: true
 summary:
@@ -247,7 +247,7 @@ Both lists end the story with Chapter 5. We have not published walkthroughs for 
 | 8 | Protective Custody |
 | 9 | The End of the Road |
 
-GTABase marks Unfinished Business as the Chapter 5 point of no return. PowerPyx also lists a short entry, Pay Abe's Fee, before Protective Custody. For how the five chapters fit together, see [how many chapters are in GTA 6](/blog/how-many-chapters-in-gta-6/), and for what happens at the end, [GTA 6 ending explained](/blog/gta-6-ending/).
+GTABase marks Unfinished Business as the Chapter 5 point of no return. PowerPyx also lists a short entry, Pay Abe's Fee, before Protective Custody. For how the five chapters fit together, see [how many chapters are in GTA 6](/blog/how-many-chapters-in-gta-6/), and for what happens at the end, [GTA 6 ending explained](/missions/gta-6-ending/).
 
 ## Side missions and basics
 

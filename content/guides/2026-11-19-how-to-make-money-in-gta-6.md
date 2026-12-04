@@ -5,6 +5,7 @@ description: "How to make money in GTA 6 without cheats: selling stolen cars, st
 image: g-how-to-make-money
 section: cheats
 date: 2026-11-19
+updated: 2026-12-04
 status: partly
 summary:
   - "Selling stolen cars to Moses from Chapter 2 is the first steady income, at about $1,000 or a little more per ordinary car."
@@ -19,7 +20,11 @@ faq:
     a: "Only after the story. The reported $250,000 cheat unlocks once the main story is finished, and using it switches off saving."
   - q: "Where do you sell cars in GTA 6?"
     a: "At Moses' auto shop from Chapter 2, at Pay 'n' Spray locations, and to Randy from Chapter 3 for high-end cars. Cars in good condition sell for more."
+  - q: "Can you make real money in GTA 6?"
+    a: "No. Cash earned in GTA 6 stays inside the game and there is no official way to turn it into real money. Claims made before launch about a currency that could be traded for real cash were never confirmed by Rockstar."
 sources:
+  - { name: "Sportskeeda: fact check, will GTA 6 allow transferring in-game money to real life", url: "https://sportskeeda.com/gta/fact-check-will-gta-6-allow-transfer-in-game-money-real-life" }
+  - { name: "Gfinity: unverified claim of a GTA 6 currency tradeable for real money", url: "https://www.gfinityesports.com/article/gta-6-could-allegedly-feature-a-currency-that-can-be-traded-for-real-life-money" }
   - { name: "PowerPyx: GTA 6 money guide", url: "https://www.powerpyx.com/gta-6-money-guide-how-to-get-money-fast/" }
   - { name: "GamesRadar+: How to farm money in GTA 6", url: "https://www.gamesradar.com/games/grand-theft-auto/gta-6-make-money-fast/" }
   - { name: "PC Gamer: GTA 6, the fastest ways to make money", url: "https://www.pcgamer.com/games/grand-theft-auto/gta-6-how-to-make-money/" }
