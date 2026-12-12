@@ -5,7 +5,7 @@ description: "The GTA 6 mission list in story order: the Prologue and Chapter 1 
 image: g-mission-list
 section: missions
 date: 2026-11-18
-updated: 2026-12-11
+updated: 2026-12-12
 status: live
 hub: true
 summary:

@@ -42,7 +42,7 @@ related: [gta-6-mission-list, gta-6-unwanted-attention-walkthrough, gta-6-lab-fe
 | Requirement | Gear Up, Lab Fees, Just a Scratch and Unwanted Attention |
 | Reward | Macizo Cigar (optional pickup) |
 | Enemies, timer, fail states | None |
-| Next mission | Hey Arnold! |
+| Next mission | [Hey Arnold!](/missions/gta-6-hey-arnold-walkthrough/) |
 
 **No marker on the map?** Pipework stays hidden until the four earlier Key Lento jobs are finished. Tick off whichever is missing:
 
@@ -135,7 +135,7 @@ Pipework is a required story mission, so it counts towards [100% completion](/mi
 
 ## What comes next
 
-Pipework closes the opening run of Key Lento errands. The next story mission is Hey Arnold!, shown on the map as Meet Brian. Before you start it, this is a good moment to empty the mailbox at the house, where the pay from Lab Fees is delivered, and to look through the [GTA 6 beginner's guide](/missions/gta-6-beginners-guide/). The full story order is in the [GTA 6 mission list](/missions/gta-6-mission-list/).
+Pipework closes the opening run of Key Lento errands. The next story mission is [Hey Arnold!](/missions/gta-6-hey-arnold-walkthrough/), shown on the map as Meet Brian. Before you start it, this is a good moment to empty the mailbox at the house, where the pay from Lab Fees is delivered, and to look through the [GTA 6 beginner's guide](/missions/gta-6-beginners-guide/). The full story order is in the [GTA 6 mission list](/missions/gta-6-mission-list/).
 
 ## What is not settled yet
 
